@@ -1,0 +1,5 @@
+﻿src/App.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/AddIftarModal.tsx(2,1): error TS6192: All imports in import declaration are unused.
+src/components/AddIftarModal.tsx(2,10): error TS2305: Module '"../types"' has no exported member 'TargetGroup'.
+src/components/AddIftarModal.tsx(2,23): error TS2305: Module '"../types"' has no exported member 'IftarType'.
+src/pages/HomePage.tsx(2,25): error TS1484: 'IftarListing' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.

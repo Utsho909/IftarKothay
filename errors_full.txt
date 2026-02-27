@@ -1,0 +1,11 @@
+﻿src/App.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/IftarCard.tsx(4,18): error TS6133: 'Clock' is declared but its value is never read.
+src/components/MapViewer.tsx(3,15): error TS7016: Could not find a declaration file for module 'leaflet'. 'E:/IftarKothay/node_modules/leaflet/dist/leaflet-src.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/leaflet` if it exists or add a new declaration (.d.ts) file containing `declare module 'leaflet';`
+src/components/MapViewer.tsx(39,17): error TS2322: Type '{ children: (Element | Element[])[]; center: [number, number]; zoom: number; style: { height: string; width: string; }; scrollWheelZoom: boolean; }' is not assignable to type 'IntrinsicAttributes & MapContainerProps & RefAttributes<LeafletMap>'.
+  Property 'center' does not exist on type 'IntrinsicAttributes & MapContainerProps & RefAttributes<LeafletMap>'.
+src/components/MapViewer.tsx(46,21): error TS2322: Type '{ attribution: string; url: string; }' is not assignable to type 'IntrinsicAttributes & TileLayerProps & RefAttributes<LeafletTileLayer>'.
+  Property 'attribution' does not exist on type 'IntrinsicAttributes & TileLayerProps & RefAttributes<LeafletTileLayer>'.
+src/components/MapViewer.tsx(53,25): error TS2322: Type '{ children: Element; key: string; position: number[]; icon: any; }' is not assignable to type 'IntrinsicAttributes & MarkerProps & RefAttributes<LeafletMarker<any>>'.
+  Property 'icon' does not exist on type 'IntrinsicAttributes & MarkerProps & RefAttributes<LeafletMarker<any>>'.
+src/types.ts(68,31): error TS6133: 'endTimeStr' is declared but its value is never read.
